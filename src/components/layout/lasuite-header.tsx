@@ -29,6 +29,7 @@ export function LasuiteHeader(): React.ReactElement {
               </div>
             </div>
             <div className="fr-header__tools">
+              <div className="fr-header__menu-links" aria-hidden="true"></div>
               <div className="fr-header__tools-links">
                 <ul className="fr-btns-group">
                   <li>
