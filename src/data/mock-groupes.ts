@@ -9,7 +9,7 @@ export const mockGroupes: Groupe[] = [
   { id: "g5", nom: "Partenariats Externes", email: "partenariats@sante.gouv.fr", description: "Relations avec les partenaires extérieurs", membresCount: 3, administrationIds: ["u1"], coordinationIds: [], isBaseGroup: false },
   { id: "g6", nom: "Formation et Compétences", email: "formation@travail.gouv.fr", description: "Plan de formation et développement des compétences", membresCount: 3, administrationIds: ["u1"], coordinationIds: ["u6"], isBaseGroup: false },
   { id: "g7", nom: "Innovation et R&D", email: "innovation@social.gouv.fr", description: "Veille et expérimentation de nouvelles solutions", membresCount: 3, administrationIds: ["u1"], coordinationIds: [], isBaseGroup: false },
-  { id: "g8", nom: "Agents", email: "agents@sante.gouv.fr", description: "Groupe de base — tous les agents de l'organisation", membresCount: 15, administrationIds: ["u1"], coordinationIds: [], isBaseGroup: true },
+  { id: "g8", nom: "Agents", email: "agents@sante.gouv.fr", description: "Tous les agents de l'organisation", membresCount: 15, administrationIds: ["u1"], coordinationIds: [], isBaseGroup: true },
 ];
 
 export const mockGroupeMembres: GroupeMembre[] = [
