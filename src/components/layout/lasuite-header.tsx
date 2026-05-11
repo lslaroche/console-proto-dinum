@@ -24,7 +24,7 @@ export function LasuiteHeader(): React.ReactElement {
                   <p className="fr-header__service-title">Console LaSuite</p>
                 </Link>
                 <p className="fr-header__service-tagline">
-                  {currentUser.prenom} {currentUser.nom} — {role === "SUPER_ADMIN" ? "Super Admin" : "Agent"}
+                  {currentUser.prenom[0]}. {currentUser.nom} — {role === "SUPER_ADMIN" ? "Super Admin" : "Agent"}
                 </p>
               </div>
             </div>
